@@ -1,35 +1,22 @@
+import {db} from "../src/db.js";
+import { ObjectId } from "mongodb";
+import argon2 from "argon2";
 
+const users = db.collection("users");
 
-const mongoose = require("mongoose");
-const userschema = new mongoose.Schema({
-    username: {
-        type: String,
+export async function adduser(username, email, password) {
+    const hashedpassword = await argon2.hash(password);
+    const user = {
+        username: username.trim(),
+        email: email.trim().toLowerCase(),
+        password: hashedpassword,
+        role: "Customer",
+        createdAt: new Date(),
+        updatedAt: new Date()
+    };
+    const result = await users.insertOne(user)
 
-        required: true,
+    return result.insertedId
+}
 
-        trim: true
-    },
-
-    email: {
-        type: String,
-        required: true,
-        unique: true,
-        lowercase: true,
-        trim: true
-    },
-
-    password: {
-        type: String,
-        required: true
-    },
-
-    role: {
-        type:  String,
-        enum: ["Customer", "Admin"],
-        default: "Customer"
-    }
-},
-{timestamps: true});
-
-module.exports = mongoose.model("User", userschema)
 
