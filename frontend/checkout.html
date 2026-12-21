@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>結帳｜小舖</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav></nav>
+  <main>
+    <form id="form" class="card" novalidate>
+      <h1>結帳</h1>
+      <input id="recipient" placeholder="收件人姓名">
+      <input id="phone" type="tel" placeholder="手機（09 開頭共 10 碼）">
+      <input id="address" placeholder="收件地址">
+      <select id="payment"><option value="cod">貨到付款</option><option value="transfer">銀行轉帳</option></select>
+      <p class="error" id="error"></p>
+      <button id="submit">送出訂單</button>
+    </form>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>商品管理｜小舖</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav></nav>
+  <main>
+    <h1>商品管理</h1>
+    <form id="form" class="card" novalidate>
+      <input id="name" placeholder="商品名稱">
+      <input id="price" type="number" min="1" placeholder="價格">
+      <input id="stock" type="number" min="0" placeholder="庫存">
+      <input id="image" placeholder="圖片網址（可留空）">
+      <input id="category" placeholder="分類">
+      <input id="desc" placeholder="商品說明">
+      <p class="error" id="error"></p>
+      <button id="submit">新增商品</button>
+    </form>
+    <div id="items">載入中…</div>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
