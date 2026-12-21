@@ -1,0 +1,302 @@
+[
+  {
+    "name": "無線耳機",
+    "price": 990,
+    "category": "3C",
+    "icon": "🎧",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1563210231-e3cf403d1292?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/black-philips-headphones-rG4bhFq7jxo",
+    "description": "藍牙連線，續航 20 小時。"
+  },
+  {
+    "name": "後背包",
+    "price": 750,
+    "category": "配件",
+    "icon": "🎒",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1681334921874-5bafe8acf433?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/a-black-backpack-sitting-on-the-ground-43xpOwurMEI",
+    "description": "可放 15 吋筆電。"
+  },
+  {
+    "name": "智慧手錶",
+    "price": 1990,
+    "category": "3C",
+    "icon": "⌚",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1551816230-ef5deaed4a26?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/black-g208-smart-watch-QhF3YGsDrYk",
+    "description": "心率與步數紀錄。"
+  },
+  {
+    "name": "馬克杯",
+    "price": 250,
+    "category": "生活",
+    "icon": "☕",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1618038686906-31b529f2342a?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/white-ceramic-mug-with-coffee-on-white-textile-1kz8pG2FCk4",
+    "description": "350 ml 陶瓷杯。"
+  },
+  {
+    "name": "運動鞋",
+    "price": 1480,
+    "category": "配件",
+    "icon": "👟",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/unpaired-gray-nike-running-shoe-LxVxPA1LOVM",
+    "description": "輕量透氣。"
+  },
+  {
+    "name": "檯燈",
+    "price": 560,
+    "category": "生活",
+    "icon": "💡",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1524820801657-fd59673fbb05?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/grey-desk-lamp-on-top-of-office-desk-U6EXlQCZ938",
+    "description": "三段亮度調整。"
+  },
+  {
+    "name": "藍牙耳塞耳機",
+    "price": 1290,
+    "category": "3C",
+    "icon": "🎧",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/shallow-focus-photo-of-apple-airpods-AgLMrojqjAM",
+    "description": "藍牙耳塞耳機，展示用商品。"
+  },
+  {
+    "name": "運動藍牙耳機",
+    "price": 890,
+    "category": "3C",
+    "icon": "🎧",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/black-and-blue-bluetooth-earbuds-qt9_OfTaaeY",
+    "description": "運動藍牙耳機，展示用商品。"
+  },
+  {
+    "name": "有線耳機",
+    "price": 290,
+    "category": "3C",
+    "icon": "🎧",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1608156639585-b3a032ef9689?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/apple-earpods-on-white-surface-lIgFLLDdqMk",
+    "description": "有線耳機，展示用商品。"
+  },
+  {
+    "name": "耳罩式耳機",
+    "price": 1690,
+    "category": "3C",
+    "icon": "🎧",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/black-and-silver-headphones-on-white-surface-LSNJ-pltdu8",
+    "description": "耳罩式耳機，展示用商品。"
+  },
+  {
+    "name": "遊戲手把",
+    "price": 1190,
+    "category": "3C",
+    "icon": "🎮",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1655560378428-7605bda51749?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/a-black-video-game-controller-_h50cvQCj_M",
+    "description": "遊戲手把，展示用商品。"
+  },
+  {
+    "name": "桌上型麥克風",
+    "price": 1590,
+    "category": "3C",
+    "icon": "🎙️",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1618754246388-ef8a6be60ed6?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/black-microphone-on-brown-wooden-desk-VH26Lvr77tA",
+    "description": "桌上型麥克風，展示用商品。"
+  },
+  {
+    "name": "鍵盤滑鼠組",
+    "price": 1390,
+    "category": "3C",
+    "icon": "⌨️",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1652819804299-eea887780ca7?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/a-close-up-of-a-computer-mouse-and-keyboard-uBfEf0339uI",
+    "description": "鍵盤滑鼠組，展示用商品。"
+  },
+  {
+    "name": "掌上遊戲機",
+    "price": 8990,
+    "category": "3C",
+    "icon": "🎮",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1630168402555-b1fc485fc95c?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/black-and-silver-nintendo-switch-Y9duQ_k6Mkc",
+    "description": "掌上遊戲機，展示用商品。"
+  },
+  {
+    "name": "手機充電組",
+    "price": 490,
+    "category": "3C",
+    "icon": "🔌",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1677145503731-87bfe49e5c67?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/a-cell-phone-with-a-charger-and-a-charger-attached-to-it-YZHHrVhyc9I",
+    "description": "手機充電組，展示用商品。"
+  },
+  {
+    "name": "簡約白色手錶",
+    "price": 1290,
+    "category": "配件",
+    "icon": "⌚",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/round-white-watch-with-white-band-2cFZ_FB08UM",
+    "description": "簡約白色手錶，展示用商品。"
+  },
+  {
+    "name": "紅色慢跑鞋",
+    "price": 1680,
+    "category": "配件",
+    "icon": "👟",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/unpaired-red-nike-sneaker-164_6wVEHfI",
+    "description": "紅色慢跑鞋，展示用商品。"
+  },
+  {
+    "name": "綠黑運動鞋",
+    "price": 1880,
+    "category": "配件",
+    "icon": "👟",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/green-and-black-nike-athletic-shoe-kP6knT7tjn4",
+    "description": "綠黑運動鞋，展示用商品。"
+  },
+  {
+    "name": "酒紅帆布鞋",
+    "price": 980,
+    "category": "配件",
+    "icon": "👟",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/unpaired-maroon-plimsoll-on-top-of-yellow-textile-a-QH9MAAVNI",
+    "description": "酒紅帆布鞋，展示用商品。"
+  },
+  {
+    "name": "白紅運動鞋",
+    "price": 1580,
+    "category": "配件",
+    "icon": "👟",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/white-and-red-nike-athletic-shoe-J2-wAQDckus",
+    "description": "白紅運動鞋，展示用商品。"
+  },
+  {
+    "name": "白色休閒鞋",
+    "price": 1380,
+    "category": "配件",
+    "icon": "👟",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/white-sneaker-on-athletic-clothing-SD9Jyl1xNQ4",
+    "description": "白色休閒鞋，展示用商品。"
+  },
+  {
+    "name": "白橘運動鞋",
+    "price": 1780,
+    "category": "配件",
+    "icon": "👟",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/pair-of-white-and-orange-athletic-shoes-on-white-box-dwKiHoqqxk8",
+    "description": "白橘運動鞋，展示用商品。"
+  },
+  {
+    "name": "棕色復古鞋",
+    "price": 1490,
+    "category": "配件",
+    "icon": "👟",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/brown-nike-sneaker-on-yellow-textile-NOpsC3nWTzY",
+    "description": "棕色復古鞋，展示用商品。"
+  },
+  {
+    "name": "透氣白球鞋",
+    "price": 1280,
+    "category": "配件",
+    "icon": "👟",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/white-sneaker-on-dark-background-NUoPWImmjCU",
+    "description": "透氣白球鞋，展示用商品。"
+  },
+  {
+    "name": "暖光桌燈",
+    "price": 690,
+    "category": "生活",
+    "icon": "💡",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1517991104123-1d56a6e81ed9?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/brown-and-white-table-lamp-with-light-pdIwPL3HU2s",
+    "description": "暖光桌燈，展示用商品。"
+  },
+  {
+    "name": "木質底座燈",
+    "price": 850,
+    "category": "生活",
+    "icon": "💡",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1769255119650-f658d3dbc397?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/a-modern-lamp-with-a-wooden-base-glows-softly-VdrwI_63-Po",
+    "description": "木質底座燈，展示用商品。"
+  },
+  {
+    "name": "立燈",
+    "price": 1290,
+    "category": "生活",
+    "icon": "💡",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1621177555630-b861919c864f?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/orange-and-black-floor-lamp-_bzFLkJyY6o",
+    "description": "立燈，展示用商品。"
+  },
+  {
+    "name": "白色桌燈",
+    "price": 620,
+    "category": "生活",
+    "icon": "💡",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1580130281320-0ef0754f2bf7?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/a-white-table-lamp-sitting-on-top-of-a-wooden-table-AgU9-qsNc1Y",
+    "description": "白色桌燈，展示用商品。"
+  },
+  {
+    "name": "金色桌燈",
+    "price": 990,
+    "category": "生活",
+    "icon": "💡",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1542728928-1413d1894ed1?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/gold-table-almp-VDPauwJ_sHo",
+    "description": "金色桌燈，展示用商品。"
+  },
+  {
+    "name": "床頭氛圍燈",
+    "price": 750,
+    "category": "生活",
+    "icon": "💡",
+    "stock": 10,
+    "image": "https://images.unsplash.com/photo-1753932847231-7949af383b98?w=600&h=600&fit=crop&q=75&auto=format",
+    "source": "https://unsplash.com/photos/a-glowing-lamp-sits-next-to-a-vase-and-books--Gem15xQAE4",
+    "description": "床頭氛圍燈，展示用商品。"
+  }
+]
