@@ -1,0 +1,74 @@
+/* 共用樣式 */
+:root { --main:#2563eb; --bg:#f6f7fb; --card:#fff; --text:#1f2937; --muted:#6b7280; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:system-ui,"Noto Sans TC",sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+a { color:inherit; text-decoration:none; }
+
+/* 導覽列 */
+nav { display:flex; flex-wrap:wrap; gap:16px; align-items:center; padding:12px 16px; background:var(--card); box-shadow:0 1px 4px #0001; }
+nav .logo { font-weight:700; font-size:1.3rem; color:var(--main); margin-right:auto; }
+
+main { max-width:1000px; margin:0 auto; padding:16px; }
+h1 { font-size:1.5rem; margin:8px 0 16px; }
+
+/* 商品列表：寬度不夠時自動換行 (RWD) */
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:14px; }
+.card { background:var(--card); border-radius:12px; padding:14px; box-shadow:0 1px 4px #0001; }
+.pic { font-size:4rem; text-align:center; background:var(--bg); border-radius:8px; }
+.price { color:var(--main); font-weight:700; }
+.muted { color:var(--muted); }
+
+input, select, button { font:inherit; padding:8px 12px; border:1px solid #d1d5db; border-radius:8px; }
+button { background:var(--main); color:#fff; border:0; cursor:pointer; }
+button.gray { background:#6b7280; }
+
+.toolbar { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
+.toolbar input { flex:1; min-width:180px; }
+
+form.card { max-width:420px; margin:0 auto 20px; display:flex; flex-direction:column; gap:8px; }
+.error { color:#dc2626; font-size:.9rem; min-height:1.2em; }
+
+.row { display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; margin-bottom:10px; }
+.row input[type=number] { width:72px; }
+
+@media (max-width:600px) {
+  nav .logo { width:100%; }
+  .grid { grid-template-columns:repeat(2,1fr); }
+}
+
+/* 電商版面 */
+:root { --main:#0f766e; --bg:#f1f3f4; }
+nav { background:#132a2e; color:#fff; }
+nav .logo { color:#fff; margin-right:0; }
+nav .logo span { color:#fbbf24; }
+.searchbar { display:flex; flex:1; min-width:220px; }
+.searchbar input { flex:1; min-width:0; border:0; border-radius:8px 0 0 8px; }
+.searchbar button { background:#fbbf24; color:#111; border-radius:0 8px 8px 0; }
+.links { display:flex; flex-wrap:wrap; gap:14px; }
+main { max-width:1200px; }
+.cats { display:flex; gap:8px; overflow-x:auto; margin-bottom:12px; }
+.cats button { background:#fff; color:var(--text); border-radius:999px; white-space:nowrap; }
+.cats button.active { background:var(--main); color:#fff; }
+.hero { background:linear-gradient(110deg,#134e4a,#0f766e); color:#fff; border-radius:12px; padding:32px 24px; margin-bottom:16px; }
+.grid { grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); }
+.grid .card { display:flex; flex-direction:column; justify-content:space-between; }
+.grid button { width:100%; border-radius:999px; }
+.grid .price { font-size:1.25rem; color:var(--text); }
+.pic { overflow:hidden; }
+.pic img { display:block; width:100%; aspect-ratio:1; object-fit:cover; }
+.detail { display:grid; grid-template-columns:2fr 2fr 1fr; gap:20px; align-items:start; }
+.buy button { width:100%; }
+button:disabled { opacity:.5; }
+@media (max-width:700px) {
+  .detail { grid-template-columns:1fr; }
+  .grid { grid-template-columns:repeat(2,1fr); }
+  .searchbar { order:3; flex-basis:100%; }
+}
+
+/* 登入／註冊頁不顯示搜尋列 */
+.no-search .searchbar { display:none; }
+.no-search .links { margin-left:auto; }
+
+.btn { display:inline-block; background:var(--main); color:#fff; padding:8px 24px; border-radius:999px; }
+#done { margin-bottom:16px; }
+#done[hidden] { display:none; }

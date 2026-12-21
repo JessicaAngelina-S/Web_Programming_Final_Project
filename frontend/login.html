@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>登入註冊｜小舖</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="no-search">
+  <nav></nav>
+  <main>
+    <form id="form" class="card" novalidate>
+      <h1 id="title">登入</h1>
+      <input id="name" placeholder="姓名" hidden>
+      <input id="email" type="email" placeholder="Email">
+      <input id="password" type="password" placeholder="密碼（至少 8 碼）">
+      <p class="error" id="error"></p>
+      <button id="submit">登入</button>
+      <a href="#" id="switch" class="price">還沒有帳號？註冊</a>
+      <a href="index.html" class="muted">先不登入，回首頁逛逛</a>
+    </form>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
