@@ -1,7 +1,7 @@
 // 資料層：所有頁面都透過這裡拿資料。
-// 後端完成後：把 USE_MOCK 改成 false，API_URL 改成後端網址即可。
-const USE_MOCK = true;
-const API_URL = "http://localhost:3000/api";
+// 前端由同一個 Express 伺服器提供，因此 API 使用同網域的 /api。
+const USE_MOCK = false;
+const API_URL = "/api";
 
 const SEED = [
   { id: "1", name: "無線耳機", price: 990,  category: "3C",   icon: "🎧", stock: 10, desc: "藍牙連線，續航 20 小時。", image: "https://images.unsplash.com/photo-1563210231-e3cf403d1292?w=600&h=600&fit=crop&q=75&auto=format", source: "https://unsplash.com/photos/black-philips-headphones-rG4bhFq7jxo" },

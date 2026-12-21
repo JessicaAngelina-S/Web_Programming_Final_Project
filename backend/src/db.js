@@ -1,7 +1,8 @@
 import { MongoClient } from "mongodb"
 import dotenv from "dotenv"
+import { fileURLToPath } from "node:url"
 
-dotenv.config();
+dotenv.config({ path: fileURLToPath(new URL("../.env", import.meta.url)) });
 
 const uri = process.env.MONGODB_URI;
 const dbname = process.env.DB_NAME;

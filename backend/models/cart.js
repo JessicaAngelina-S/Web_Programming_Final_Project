@@ -1,5 +1,5 @@
 import {db} from "../src/db.js";
-import { ObjectId, ReturnDocument } from "mongodb";
+import { ObjectId } from "mongodb";
 const carts = db.collection("carts");
 
 const products =  db.collection("products");
@@ -41,7 +41,7 @@ export async function addtocart(userId, productId, quantity) {
             userId: new ObjectId(userId),
             productId : new ObjectId(productId),
             quantity:{
-                $lte: product.stock -quantity
+                $lte: Math.min(product.stock, 99) - quantity
             }
         },
     {
@@ -50,7 +50,7 @@ export async function addtocart(userId, productId, quantity) {
         },
 
         $set: {
-            updateAt: new Date()
+            updatedAt: new Date()
         },
         $setOnInsert:{
             createdAt: new Date()
@@ -97,7 +97,7 @@ export async function getcart(userId) {
                 as: "product"
             }},
         {
-            $unwind: "$product"
+            $unwind: { path: "$product", preserveNullAndEmptyArrays: true }
         },  
         {
             $project: {
@@ -106,16 +106,16 @@ export async function getcart(userId) {
                 productId: 1,
                 quantity: 1,
 
-                name: "$product.name",
-                price: "$product.price",
+                name: { $ifNull: ["$product.name", "商品已下架"] },
+                price: { $ifNull: ["$product.price", 0] },
                 image: "$product.image",
-                stock: "$product.stock",
+                stock: { $ifNull: ["$product.stock", 0] },
 
                 // Menghitung harga per item
                 subtotal: {
                     $multiply: [
                         "$quantity",
-                        "$product.price"
+                        { $ifNull: ["$product.price", 0] }
                     ]
                 }
             }

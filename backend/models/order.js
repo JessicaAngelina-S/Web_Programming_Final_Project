@@ -16,7 +16,7 @@ export async function initializeorder() {
 
 }
 
-export async function createorder(userId, address) {
+export async function createorder(userId, address, details = {}) {
     if(!ObjectId.isValid(userId)){
         return null;
     }
@@ -49,6 +49,14 @@ export async function createorder(userId, address) {
             if(cartItems.length === 0){
                 throw new Error ("Cart is empty");
 
+            }
+            // 結帳內容必須與資料庫購物車一致，防止同步失敗而誤下單。
+            if (details.expectedItems) {
+                const expected = new Map(details.expectedItems.map(item => [item.productId, item.quantity]));
+                if (expected.size !== cartItems.length || cartItems.some(item =>
+                    expected.get(String(item.productId)) !== item.quantity)) {
+                    throw new Error("Cart changed");
+                }
             }
             const items =[];
             let total= 0;
@@ -100,6 +108,9 @@ export async function createorder(userId, address) {
             items: items,
             total: total,
             address: address.trim(),
+            ...(details.recipient !== undefined && { recipient: details.recipient }),
+            ...(details.phone !== undefined && { phone: details.phone }),
+            ...(details.payment !== undefined && { payment: details.payment }),
             status: "Pending",
             createdAt: new Date(),
             updatedAt: new Date()
