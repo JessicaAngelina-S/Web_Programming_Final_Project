@@ -1,4 +1,4 @@
-import { db } from "../src/db.js";
+import { db, client } from "../src/db.js";
 import{ObjectId}  from "mongodb";
 const products =db.collection("products");
 
@@ -63,19 +63,26 @@ export async function updateproduct(id, name, price, stock, category, descriptio
 }
 
 export async function deleteproduct(id) {
-    if(!ObjectId.isValid(id)){
-        return false;
-
+    if (!ObjectId.isValid(id)) return false;
+    const productId = new ObjectId(id);
+    const session = client.startSession();
+    try {
+        return await session.withTransaction(async () => {
+            // 待處理訂單可能取消而需要回補庫存，因此不允許永久刪除此商品。
+            const pending = await db.collection("orders").findOne({
+                "items.productId": productId,
+                status: "Pending"
+            }, { session });
+            if (pending) throw new Error("Product has pending orders");
+            const result = await products.deleteOne({ _id: productId }, { session });
+            if (!result.deletedCount) return false;
+            await db.collection("carts").deleteMany({ productId }, { session });
+            return true;
+        });
+    } finally {
+        await session.endSession();
     }
-
-    const result = await products.deleteOne({
-        _id: new ObjectId(id)
-    });
-
-    return result.deletedCount>0;
-    
 }
-
 
 export async function searchproduct(keyword) {
     const escaped = keyword.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
