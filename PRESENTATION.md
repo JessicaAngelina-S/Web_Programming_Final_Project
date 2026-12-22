@@ -253,10 +253,7 @@ flowchart LR
 - 比對前端 API 規格與既有 MongoDB Models
 - 建立 Express 路由與 JWT 權限驗證
 - 處理前端與資料庫欄位名稱差異
-- 檢查購物車同步及訂單流程
-- 建立 HTTP API 自動測試
-- 排查 MongoDB Atlas Network Access 與 TLS 問題
-- 整理 README、環境設定及 Render 部署方式
+- 整理 README
 
 AI 提供的程式碼與建議皆依專案實際資料結構調整，並透過語法檢查、HTTP API 測試及實際操作確認後採用。組員仍負責功能確認、版本控制、Code Review 與最終部署。
 
