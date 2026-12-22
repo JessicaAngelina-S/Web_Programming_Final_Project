@@ -243,12 +243,10 @@ DB_NAME
 
 本專案使用 ChatGPT 協助：
 
-- 比對前端 API 規格與既有 MongoDB models
+- 比對前端 API 規格與既有 MongoDB Models
 - 建立 Express 路由與 JWT 權限驗證
 - 處理前端與資料庫欄位名稱差異
-- 檢查購物車同步及訂單交易流程
-- 建立 API 自動測試
-- 整理 README、啟動方式與部署設定
+- 整理 README
 
 AI 提供的程式碼與建議均依照專案原有資料結構進行調整，並經過組員閱讀、語法檢查、HTTP API 測試及實際 MongoDB Atlas 註冊測試後才採用。組員仍負責功能確認、版本控制、Code Review 與最終部署。
 
